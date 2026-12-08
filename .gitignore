@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+
+# Build output
+build/
+AppleTVRemote/build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Archives
+*.zip

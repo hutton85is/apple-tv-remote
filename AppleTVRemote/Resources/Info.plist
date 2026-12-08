@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Apple TV Remote</string>
+    <key>CFBundleDisplayName</key>
+    <string>Apple TV Remote</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.appletvremote.mac</string>
+    <key>CFBundleExecutable</key>
+    <string>AppleTVRemote</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Apple TV Remote finds and controls your Apple TV on your home network.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_companion-link._tcp</string>
+        <string>_airplay._tcp</string>
+        <string>_mediaremotetv._tcp</string>
+        <string>_raop._tcp</string>
+        <string>_touch-able._tcp</string>
+        <string>_appletv-v2._tcp</string>
+        <string>_hscp._tcp</string>
+        <string>_device-info._tcp</string>
+        <string>_sleep-proxy._udp</string>
+    </array>
+</dict>
+</plist>
